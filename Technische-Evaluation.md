@@ -1,5 +1,3 @@
-# Technische Evaluation
-
 ### Frontend-Framework: Vue 3 
 Die Entscheidung, Vue 3 zur Umsetzung des Frontends zu nutzen, hat sich als eine gute Wahl herausgestellt - durch Vorwissen in der Entwicklung von Vue-Systemen konnten viele Elemente grundsätzlich schnell eingebunden werden. Gleichzeitig hat sich die hohe Verfügbarkeit von Modulen, welche für Vue-Systeme konzipiert wurden (z.B. [Vue Live](https://www.npmjs.com/package/vue-live?activeTab=dependents) als sehr großer Vorteil bei der Entwicklung neuer Features wie der Component-Library herausgestellt.
 Einzig bei dem Deployment von Test-Versionen via GitHub Pages existieren Hürden, sodass Extraschritte getätigt werden müssen, damit das Frontend dort nutzbar ist (vor allem hinsichtlich Routing). 
