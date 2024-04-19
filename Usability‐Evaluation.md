@@ -51,3 +51,21 @@ Um die Usability des Systems aus Nutzersicht zu evaluieren, wird die _Cognitive 
 | Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Nein** ❌, das Symbol des Stiftes, welches für den Button zum Erstellen einer Komponente angezeigt wird, wird von vielen Nutzern als "Bearbeiten"-Aktion und nicht als "Erstellen"-Aktion interpretiert.|
 | Werden Nutzer die korrekte Handlungsoption mit dem Ziel verknüpfen? |  **Nein** ❌, der Button zum Erstellen einer Komponente ist missverständlich dargestellt und sollte durch ein anderes Symbol ersetzt werden.|
 | Werden Nutzer nach Durchführung der korrekten Handlungsoption einen Fortschritt hinsichtlich des Ziels sehen? | **Ja**, nach einem Klick auf den Button öffnet sich der Code-Editor inklusive Live-Vorschau der Komponente.|
+
+#### Eine Komponente live im System bearbeiten
+
+| Analyse-Frage  | Fazit  |
+| :------------- | :----- |
+| Werden Nutzer versuchen, das richtige Ziel zu erreichen?     | **Ja**, die Maus zu nutzen, um mit dem Code einer Komponente zu interagieren, ist intuitiv und naheliegend.|
+| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Ja**, da der Cursor bei hover über den Komponenten-Code als "text-cursor" dargestellt wird, wird verdeutlicht, dass hier eine Interaktion mit dem Code möglich ist. |
+| Werden Nutzer die korrekte Handlungsoption mit dem Ziel verknüpfen? |  **Ja**, es ist naheliegend, zu versuchen, mit dem dargestellten Code zu interagieren, um diesen zu bearbeiten.|
+| Werden Nutzer nach Durchführung der korrekten Handlungsoption einen Fortschritt hinsichtlich des Ziels sehen? | **Ja**, nach einer Änderung an dem Code wird die dargestellte Komponente stets unmittelbar mit den getätigten Änderungen aktualisiert.|
+
+#### Eine Komponente live im System bearbeiten
+
+| Analyse-Frage  | Fazit  |
+| :------------- | :----- |
+| Werden Nutzer versuchen, das richtige Ziel zu erreichen?     | **Ja**, die Maus zu nutzen, um mit dem Code einer Komponente zu interagieren, ist intuitiv und naheliegend.|
+| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Ja**, da der Cursor bei hover über den Komponenten-Code als "text-cursor" dargestellt wird, wird verdeutlicht, dass hier eine Interaktion mit dem Code möglich ist. |
+| Werden Nutzer die korrekte Handlungsoption mit dem Ziel verknüpfen? |  **Ja**, es ist naheliegend, zu versuchen, mit dem dargestellten Code zu interagieren, um diesen zu bearbeiten.|
+| Werden Nutzer nach Durchführung der korrekten Handlungsoption einen Fortschritt hinsichtlich des Ziels sehen? | **Ja**, nach einer Änderung an dem Code wird die dargestellte Komponente stets unmittelbar mit den getätigten Änderungen aktualisiert.|
