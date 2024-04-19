@@ -29,6 +29,25 @@ Um die Usability des Systems aus Nutzersicht zu evaluieren, wird die _Cognitive 
 | Analyse-Frage  | Fazit  |
 | :------------- | :----- |
 | Werden Nutzer versuchen, das richtige Ziel zu erreichen?     | **Ja**, durch die Darstellung des Buttons "Annotation verfassen" am Ende einer Guideline ist klar definiert, dass durch einen Klick auf den Button eine Annotation angelegt werden kann. |
-| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Nein**, da es nach der Markierung des relevanten Textes der Guideline zu lange dauert, bis das Formular zum Verfassen der Annotation auftaucht (zwecks debounce, damit genug Zeit ist, die Markierung eventuell anzupassen), können Nutzer verwirrt werden und die Markierung des Textes verändern oder ganz entfernen, bevor das Formular auftaucht. Dadurch wird die Aktion abgebrochen, da das Formular nicht bei einer leeren Markierung auftaucht.|
+| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Nein** ❌, da es nach der Markierung des relevanten Textes der Guideline zu lange dauert, bis das Formular zum Verfassen der Annotation auftaucht (zwecks debounce, damit genug Zeit ist, die Markierung eventuell anzupassen), können Nutzer verwirrt werden und die Markierung des Textes verändern oder ganz entfernen, bevor das Formular auftaucht. Dadurch wird die Aktion abgebrochen, da das Formular nicht bei einer leeren Markierung auftaucht.|
 | Werden Nutzer die korrekte Handlungsoption mit dem Ziel verknüpfen? |  **Ja**, da dieser Button klar definiert, zu welchem Zweck er existiert und er der einzige ist, welcher den Begriff "Annotation" referenziert, muss nicht zwischen verschiedenen Optionen abgewägt werden - es ist minimaler kognitiver Aufwand notwendig.|
 | Werden Nutzer nach Durchführung der korrekten Handlungsoption einen Fortschritt hinsichtlich des Ziels sehen? | **Ja**, nach Markierung des für die Annotation relevanten Textes taucht das Formular zum Verfassen der Annotation prominent auf dem Bildschirm auf.|
+
+
+#### Eine Guideline als Experte bestätigen
+
+| Analyse-Frage  | Fazit  |
+| :------------- | :----- |
+| Werden Nutzer versuchen, das richtige Ziel zu erreichen?     | **Ja**, durch die Darstellung des Buttons "Guideline bestätigen" am Ende einer Guideline ist klar definiert, dass die Guideline durch einen Klick auf den Button bestätigt werden kann. |
+| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Ja**, der Button wird nach dem Lesen einer Guideline am Ende der Seite auftauchen und bietet dem Nutzer den logischen nächsten Handlungsschritt nach dem auslesen des Textes an.|
+| Werden Nutzer die korrekte Handlungsoption mit dem Ziel verknüpfen? |  **Ja**, dieser Button gibt klar an, was bei einem Klick passieren wird, und es gibt keine ähnlichen Buttons oder Aktionen, welche zu einem Missverständnis führen könnten.|
+| Werden Nutzer nach Durchführung der korrekten Handlungsoption einen Fortschritt hinsichtlich des Ziels sehen? | **Ja**, nach der Bestätigung lädt die Guideline neu, und der Nutzer sieht sieht sich nun selbst in der Liste der Experten, welche die Guideline bestätigt haben.|
+
+#### Eine Komponente in der Component-Library anlegen
+
+| Analyse-Frage  | Fazit  |
+| :------------- | :----- |
+| Werden Nutzer versuchen, das richtige Ziel zu erreichen?     | **Ja**, der Weg über die Komponenten-Sektion des Systems ist logisch aufgebaut, Nutzer erwarten, dass sie hier eine neue Komponente anlegen können.|
+| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Nein** ❌, das Symbol des Stiftes, welches für den Button zum Erstellen einer Komponente angezeigt wird, wird von vielen Nutzern als "Bearbeiten"-Aktion und nicht als "Erstellen"-Aktion interpretiert.|
+| Werden Nutzer die korrekte Handlungsoption mit dem Ziel verknüpfen? |  **Nein** ❌, der Button zum Erstellen einer Komponente ist missverständlich dargestellt und sollte durch ein anderes Symbol ersetzt werden.|
+| Werden Nutzer nach Durchführung der korrekten Handlungsoption einen Fortschritt hinsichtlich des Ziels sehen? | **Ja**, nach einem Klick auf den Button öffnet sich der Code-Editor inklusive Live-Vorschau der Komponente.|
