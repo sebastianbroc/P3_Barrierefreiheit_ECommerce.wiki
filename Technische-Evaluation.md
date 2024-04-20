@@ -22,3 +22,9 @@ Fazit: Es war die richtige Entscheidung, MySQL für die Datenhaltung zu verwende
 Da das System in der P3-Phase erstmalig durch Test-Nutzer ausgiebiger genutzt wurde, konnten hinsichtlich Design und Interaktion neue Probleme identifiziert werden. Diese betrafen vor allem die Darstellung auf kleineren Viewports wie Smartphones oder Tablets. Aus diesem Grund wurde die Navigation auf kleinen Viewports angepasst, sodass in der Menüleiste stets ein "Zurück"-Button eingeblendet wird, welcher die Funktionalität des Zurück-Buttons in Browsern auf WIMP-Geräten nachbildet und den Wechsel zwischen Sektionen des Systems am Smartphone vereinfachen soll.<br><br>
 An einigen weiteren Stellen im System sind Style-Probleme wie überlappende oder aus dem Viewport herausragende Elemente aufgetreten, welche durch CSS-Anpassungen für kleine Viewports behoben werden konnten.
 <br clear="right"/>
+
+
+### Keycloak: GMID support
+Die Entscheidung, das Keycloak-System mit einzubinden, hat sich als besonders nutzerfreundlich erwiesen, da die Hürden, persönliche Daten zu hinterlegen und sich erst registrieren zu müssen, wegfallen. <br/>
+<img width="400" align="right" alt="p3_keycloak" src="https://github.com/sebastianbroc/P3_Barrierefreiheit_ECommerce/assets/12944992/589591b6-fa0c-4a57-a62a-54541686a716"> Durch die Kommunikation mit dem Keycloak-System der Köln war es möglich, den Studenten inhärent einen Zugriff auf die von uns entwickelte Plattform zu gewährleisten. Studenten mit einer "inf nummer" müssen sich demnach nicht mehr erst neu registrieren und können sich stattdessen mit den bereits vorhandenen Daten anmelden. 
+
