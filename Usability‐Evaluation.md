@@ -66,6 +66,6 @@ Um die Usability des Systems aus Nutzersicht zu evaluieren, wird die _Cognitive 
 | Analyse-Frage  | Fazit  |
 | :------------- | :----- |
 | Werden Nutzer versuchen, das richtige Ziel zu erreichen?     | **Ja**, die Maus zu nutzen, um mit dem Code einer Komponente zu interagieren, ist intuitiv und naheliegend.|
-| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Ja**, da der Cursor bei hover über den Komponenten-Code als "text-cursor" dargestellt wird, wird verdeutlicht, dass hier eine Interaktion mit dem Code möglich ist. |
+| Werden Nutzer erkennen, dass die korrekte Handlungsoption verfügbar ist?      | **Ja**, da der Editor visuell vom Hintergrund abgehoben ist und and den Stil von regulären IDEs erinnert. |
 | Werden Nutzer die korrekte Handlungsoption mit dem Ziel verknüpfen? |  **Ja**, es ist naheliegend, zu versuchen, mit dem dargestellten Code zu interagieren, um diesen zu bearbeiten.|
 | Werden Nutzer nach Durchführung der korrekten Handlungsoption einen Fortschritt hinsichtlich des Ziels sehen? | **Ja**, nach einer Änderung an dem Code wird die dargestellte Komponente stets unmittelbar mit den getätigten Änderungen aktualisiert.|
