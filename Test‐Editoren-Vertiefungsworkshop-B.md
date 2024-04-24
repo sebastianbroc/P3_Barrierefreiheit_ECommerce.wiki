@@ -8,7 +8,7 @@ Dieser Editor erzwingt, dass ein Nutzer einen Alt-Text beim Hinzufügen eines Bi
 
 ## Barrierefreiheits-Check mit Badge
 <img width="400" align="right" src="https://github.com/sebastianbroc/P3_Barrierefreiheit_ECommerce/assets/63352229/80b32777-7494-4360-9d75-46711344b33c">
-In diesem Editor wird dem Nutzer via einem Live-Status-Badge Feedback gegeben, ob der Beitrag zur Zeit barrierefrei ist. Anders als bei dem ersten Test-Editor wird dabei das Hinzufügen eines Bildes ohne Alt-Text nicht unterbunden, in einem solchen Fall würde lediglich das Badge den Nutzer darauf hinweisen, dass der Beitrag den Status der Barrierefreiheit soeben verloren hat.
+In diesem Editor wird dem Nutzer via einer Live-Status-Badge Feedback gegeben, ob der Beitrag zur Zeit barrierefrei ist. Anders als bei dem ersten Test-Editor wird dabei das Hinzufügen eines Bildes ohne Alt-Text nicht unterbunden, in einem solchen Fall würde lediglich die Badge den Nutzer darauf hinweisen, dass der Beitrag den Status der Barrierefreiheit soeben verloren hat.
 <br clear="right">
 
 ## Ki-Generierter Alt-Text
